@@ -1,0 +1,4 @@
+.group-vertical .ant-checkbox-group {
+    display: flex !important;
+    flex-direction: column !important;
+}

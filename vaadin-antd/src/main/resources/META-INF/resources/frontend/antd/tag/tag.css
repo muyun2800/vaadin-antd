@@ -1,0 +1,9 @@
+/* tag组件中图标和文字的间隔 */
+.ant-tag>flow-content-container+span,
+.ant-tag>span+flow-content-container {
+    margin-inline-start: 7px;
+}
+
+/* .ant-tag antd-icon {
+  margin-inline-start: 3px;
+} */

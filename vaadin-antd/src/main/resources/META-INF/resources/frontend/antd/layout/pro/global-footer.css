@@ -1,0 +1,32 @@
+.ant-pro-global-footer {
+    margin-block: 0;
+    margin-block-start: 48px;
+    margin-block-end: 24px;
+    margin-inline: 0;
+    padding-block: 0;
+    padding-inline: 16px;
+    text-align: center;
+}
+
+.ant-pro-global-footer-list {
+    margin-block-end: 8px;
+    color: rgba(0, 0, 0, 0.65);
+}
+
+.ant-pro-global-footer-list-link {
+    color: rgba(0, 0, 0, 0.65);
+    text-decoration: none;
+}
+
+.ant-pro-global-footer-list *:not(:last-child) {
+    margin-inline-end: 8px;
+}
+
+.ant-pro-global-footer-list:hover {
+    color: #1677ff;
+}
+
+.ant-pro-global-footer-copyright {
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.88);
+}
