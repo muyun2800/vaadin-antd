@@ -6,11 +6,11 @@
 
     <groupId>io.gitee.muyun2800</groupId>
     <artifactId>vaadin-antd</artifactId>
-    <name>vaadin-antd</name>
-    <version>1.0.1-SNAPSHOT</version>
+    <name>Ant Design Add-on for Vaadin</name>
+    <version>1.2.0-SNAPSHOT</version>
 
     <description>
-        vaadin-antd是ant design的vaadin实现，让java开发人员只使用java语言就可以快速开发出ant design风格的中后台界面。
+        vaadin-antd是Ant Design 的 Vaadin 实现，它让 Java 开发人员无需编写前端代码，仅凭 Java 语言即可快速构建 Ant Design 风格的中后台界面。
     </description>
     <url>https://gitee.com/muyun2800/vaadin-antd</url>
 
@@ -27,6 +27,17 @@
         </developer>
     </developers>
 
+    <organization>
+        <name>muyun</name>
+    </organization>
+
+    <licenses>
+        <license>
+            <name>Apache 2</name>
+            <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
 
     <properties>
         <!--        <vaadin.version>24.4.20</vaadin.version>-->
@@ -39,16 +50,7 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     </properties>
 
-    <organization>
-        <name>###author###</name>
-    </organization>
-    <licenses>
-        <license>
-            <name>Apache 2</name>
-            <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
-            <distribution>repo</distribution>
-        </license>
-    </licenses>
+
     <dependencyManagement>
         <dependencies>
             <dependency>
@@ -284,14 +286,15 @@
                         </configuration>
                     </plugin>
 
-                    <!-- 中间库发布配置-->
+                    <!-- 中央库发布配置-->
                     <plugin>
                         <groupId>org.sonatype.central</groupId>
                         <artifactId>central-publishing-maven-plugin</artifactId>
-                        <version>0.7.0</version>
+                        <version>0.8.0</version>
                         <extensions>true</extensions>
                         <configuration>
                             <publishingServerId>central</publishingServerId>
+                            <autoPublish>true</autoPublish>
                         </configuration>
                     </plugin>
                     <!-- 要发布至中间库，需要配置gpg签名-->
